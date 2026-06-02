@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White Shield Container acting as base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 L86,32 L86,62 C86,81 72,95 54,98 C36,95 22,81 22,62 L22,32 Z" />
+    
+    <!-- Secure Lock inside Shield -->
+    <path
+        android:fillColor="#0F4C81"
+        android:pathData="M42,56 h24 v16 c0,2.2 -1.8,4 -4,4 h-16 c-2.2,0 -4,-1.8 -4,-4 Z" />
+    <path
+        android:strokeColor="#0F4C81"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M47,56 v-6 c0,-3.86 3.14,-7 7,-7 s7,3.14 7,7 v6" />
+    
+    <!-- Verified Checkmark in Upper Shield Center -->
+    <path
+        android:fillColor="#138A8A"
+        android:pathData="M51,46 l-4,-4 -1.5,1.5 5.5,5.5 10,-10 -1.5,-1.5 z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "ExamBro SMK",
+  "description": "ExamBro SMK - Platform Ujian Berbasis Komputer Aman & Anti-Cheat dengan Sinkronisasi Spreadsheet Teratur",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
